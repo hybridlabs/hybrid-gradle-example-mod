@@ -1,0 +1,13 @@
+plugins {
+    id 'dev.hybridlabs.fabric'
+    id 'org.jetbrains.kotlin.jvm'
+}
+
+dependencies {
+    // Mod dependencies go here, for example:
+    // modImplementation "maven.modrinth:geckolib:${geckolib_version}"
+}
+
+publishMods.platforms.configureEach {
+    requires 'fabric-api', 'fabric-language-kotlin'
+}

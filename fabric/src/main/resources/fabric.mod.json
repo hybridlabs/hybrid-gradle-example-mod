@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "example_mod",
+  "version": "${version}",
+  "name": "${mod_name}",
+  "description": "${description}",
+  "authors": [
+    "${mod_author}"
+  ],
+  "contact": {
+    "homepage": "https://hybridlabs.net/",
+    "sources": "https://github.com/hybridlabs/hybrid-gradle-example-mod",
+    "issues": "https://github.com/hybridlabs/hybrid-gradle-example-mod/issues"
+  },
+  "license": "${license}",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      {
+        "value": "dev.hybridlabs.example.fabric.ExampleModFabric",
+        "adapter": "kotlin"
+      }
+    ]
+  },
+  "mixins": [
+    "example_mod.mixins.json"
+  ],
+  "depends": {
+    "minecraft": "~${minecraft_version}",
+    "java": ">=${java_version}",
+    "fabricloader": ">=${fabric_loader_version}",
+    "fabric-api": "*",
+    "fabric-language-kotlin": ">=${fabric_kotlin_version}"
+  }
+}
