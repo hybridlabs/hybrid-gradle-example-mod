@@ -1,7 +1,10 @@
 # Example Mod
 
-A minimal Minecraft 1.21.1 mod for Fabric and NeoForge, built with
+A minimal Minecraft mod for Fabric and NeoForge, built with
 [hybrid-gradle](https://github.com/hybridlabs/hybrid-gradle). Copy it to start a new mod.
+
+The branch name is the Minecraft version it targets: `1.21.1`, `1.21.11`, `26.1.2`, `26.2` and
+`26.3`. `main` tracks 1.21.1.
 
 ## Layout
 

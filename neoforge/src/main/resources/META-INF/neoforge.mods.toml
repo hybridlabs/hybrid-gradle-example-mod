@@ -1,5 +1,5 @@
 modLoader = "kotlinforforge"
-loaderVersion = "[5,)"
+loaderVersion = "[4,)"
 license = "${license}"
 issueTrackerURL = "https://github.com/hybridlabs/hybrid-gradle-example-mod/issues"
 
